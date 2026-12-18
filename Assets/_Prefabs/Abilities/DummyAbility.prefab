@@ -44,7 +44,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7675da54c59bcdb4b91ef87a99cbb50e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DummyAbility
-  cooldown: 1
-  sprite: {fileID: -4462481987945752853, guid: 152b2fbd5f9cf4846ae0e60186d651d8, type: 3}
-  DeactivatedSprite: {fileID: 0}
+  cooldown: 10
+  sprite: {fileID: -1597780859, guid: 998ea3aeca0044346a74587ad7e0d501, type: 3}
+  DeactivatedSprite: {fileID: 1157727776, guid: 998ea3aeca0044346a74587ad7e0d501, type: 3}
   dummyPrefab: {fileID: 9068089873973309862, guid: 40998600084e00e4f934017d3de8b472, type: 3}

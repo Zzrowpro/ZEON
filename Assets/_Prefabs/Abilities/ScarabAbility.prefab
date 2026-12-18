@@ -44,9 +44,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6a3da6c3c2218d44a2672d3f9c9ebba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScarabAbility
-  cooldown: 2
-  sprite: {fileID: 373210690442623999, guid: 152b2fbd5f9cf4846ae0e60186d651d8, type: 3}
-  DeactivatedSprite: {fileID: 0}
+  cooldown: 20
+  sprite: {fileID: -1363348486, guid: 998ea3aeca0044346a74587ad7e0d501, type: 3}
+  DeactivatedSprite: {fileID: 4828280945767562593, guid: 998ea3aeca0044346a74587ad7e0d501, type: 3}
   scarabPrefab: {fileID: 2146199506591097511, guid: c0fb36291cb59a24bafe51ff30594014, type: 3}
   scarabCount: 2
   canSpawnScarab: 1

@@ -168,7 +168,6 @@ public class PlayerController : MonoBehaviour
         }
 
         //Bar Displays
-        fuelBar.setFuel(Fuel);
         nitroBar.setFuel(NitroFuel);
 
         // Mouse direction
@@ -234,31 +233,12 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
-        if(Fuel > 0)
-        {
-            RotateShip();
-            HandleThrust();
-            KillSidewaysVelocity();
-            ClampSpeed();
-            //Burst();
-            fuelCheck = false;
-        }
-        else if (Fuel == 0 && !fuelCheck) // Push the players spaceship in a random direction when game ends.
-        {
-            StopBoost();
-            fuelCheck = true;
-            Vector2 direction = UnityEngine.Random.insideUnitCircle; 
-            rb.AddForce(direction * 5, ForceMode2D.Force);    
-        }
-
+        RotateShip();
+        HandleThrust();
+        KillSidewaysVelocity();
+        ClampSpeed();
+        //Burst();
     }
-
-    // void RotateTowardsMouse() //MouseBased Movement
-    // {
-    //     float angle = Mathf.Atan2(mouseDirection.y, mouseDirection.x) * Mathf.Rad2Deg - 90f;
-    //     float smoothedAngle = Mathf.LerpAngle(rb.rotation, angle, rotationSpeed * Time.fixedDeltaTime);
-    //     rb.MoveRotation(smoothedAngle);
-    // }
 
     void RotateShip()
     {
